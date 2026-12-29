@@ -1,3 +1,5 @@
+![Gameplay](assets/gameplay.gif)
+
 ## Game Overview
 
 Eleven wakes up in the Upside Down without her powers. Trapped in UPSIDE DOWN she must navigate dangerous terrain, climb platforms, avoid attacking vines and escape Demogorgons and Vecna until she finds a box of Eggos that restores her powers.
@@ -69,19 +71,3 @@ The game was successfully built and tested on macOS.
 - **ShaderManager:** Loads and manages shaders, including effects that require individual sprite-region coordinates within the atlas.
 - **SoundManager:** Owns registered sound buffers and sound instances. Sounds can be retrieved by name.
 - **WindowManager:** Manages the shared SFML window, camera settings, coordinate transformations and viewport resizing.
-
-## Potential Bonus: Complex Shaders
-
-The portal shader creates animated waves and radial distortion while sampling the correct sprite region from the shared atlas. The psychic-power shader adds a pulsing blue-purple glow to projectiles and impact effects. These shaders make important gameplay objects easier to recognize while improving the atmosphere.
-
-## Resources and AI Usage
-
-The project uses the CMPUT 350 starter code and SFML 3.1.0. The setting, characters and custom sprites draw inspiration from the Netflix series *Stranger Things*. We generated the custom sprites by prompting ChatGPT.
-
-OpenAI Codex was used during development to help refactor the engine into scenes, organize gameplay systems, debug menu input, respawning and combat gates, and review the sprite-atlas and shader integration. It also helped improve comments and project documentation. The team reviewed, tested and adjusted all suggested changes to fit the existing engine. For more details and the exact prompts used, see [AI-LOG.TXT](AI-LOG.TXT).
-
-## Reflection
-
-The shared texture atlas allowed us to render multiple sprites efficiently using vertex arrays. One challenge was adapting the portal shader to sample only its own animation frame within the atlas. We also encountered texture packing issues when adding the vine animations, which were resolved by adjusting the asset registration order.
-
-Gameplay testing helped us verify staircase jumps, collision detection, vine attack timing and projectile damage. AI assistance was useful for identifying bugs and suggesting solutions, although the generated code required review, testing and adjustments to fit our existing engine architecture.
